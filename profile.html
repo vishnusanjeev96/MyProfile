@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjeev Profile</title>
+    <style>
+        body{
+            margin: 0px;
+            padding: 0px;
+        }
+        .main1{
+            width: 100vw;
+            height: 10vh;
+            background-color: #C1B309;
+            position: relative;
+        }
+        .main1 .m11 h1{
+            margin: 0px;
+        }
+        .main1 .m11{
+            position: absolute;
+            top: 50%;
+            left: 25%;
+            font-size: x-large;
+            color: #fff;
+            transform: translate(-50%, -50%);
+        }
+        .m12{
+            position: absolute;
+            right: 2vw;
+            bottom: 0vh;
+        }
+        .m12 td a{
+            font-size: x-large;
+            color: #fff;
+            text-decoration: none;
+            padding-left: 70px;
+            font-weight: bold;
+        }
+        .m12 td a:hover{
+            color: black;
+        }
+        .main2{
+            width: 100vw;
+            height: 80vh;
+            position: relative;
+            /* background-color: #C1B309; */
+        }
+        #im1{
+            width: 100%;
+            height: 100%;
+        }
+        .main2 .m21{
+            position: absolute;
+            top: 100px;
+            left: 100px;
+            font-size: x-large;
+            color: #fff ;
+        }
+        .m21 span {
+            color: yellow;
+        }
+        .main2 .m22 {
+            position: absolute;
+            top: 400px;
+            left: 100px;
+        }
+        .m22 button{
+            font-size: large;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 12px;
+        }
+        .m22 button:hover{
+            background-color: #cccc3c;
+            color: #fff;
+            cursor: pointer;
+        }
+        .m23{
+            position: absolute;
+            right: 300px;
+            top: 20px;
+        }
+        .m23 img{
+            width: 450px;
+            height: 590px;
+            border-radius: 100px;
+            
+        }
+        .m24{
+            position: absolute;
+            right: 5vh;
+            top: 150px;
+            display: none;
+            font-size: large;
+        }
+        .m24 h1{
+            font-size: xxx-large;
+            color: #1a1a1a;
+            text-align: center;
+        }
+        .m24 img{
+            width: 100px;
+            height: 100px;
+            padding-left: 20px;
+        }
+        .m25{
+            position: absolute;
+            top: 60vh;
+            left: 5vw;
+        }
+        .m25 img{
+            width: 50px;
+            padding-left: 30px;
+            transition: all 0.3s ease-in-out;
+        }
+        .m25 img:hover{
+            transform: scale(1.2);
+            cursor: pointer;
+        }
+        .main3{
+            width: 100vw;
+            height: 10vh;
+            background-color: #C1B309;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main1">
+        <div class="m11"><h1>SANJEEV</h1></div>
+
+        <div class="m12">
+            <table>
+                <tr>
+                    <td><a href="/day-9/profile.html">Home</a></td>
+                    <td><a href="#">Education</a></td>
+                    <td><a href="#">Skills</a></td>
+                    <td><a href="#">Exprience</a></td>
+                    <td><a href="#">Contact</a></td>
+                </tr>
+            </table>
+            
+        </div>
+    </div>
+    <div class="main2">
+
+            <img src="/images/flat-lay-geometric-shapes-background_23-2148319011.avif" alt="img" id="im1">
+
+        <div class="m21">
+            <h1 id="h1">Hi there,</h1>
+            <h1 id="h2">This is <span>Sanjeev</span></h1>
+            <h1 id="h3">Software Developer</h1>
+        </div>
+
+        <div class="m22">
+            <button id="b">About</button>
+        </div>
+
+        <div class="m23" id="visiable">
+            <img src="/images/ppp.jpeg" alt="Profile-picture" id="im2">
+        </div>
+
+        <div class="m24" id="hidden">
+            <h1>Prusing as MERN Intern</h1>
+            
+            <img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/badge-html-5-64.png" alt="">
+            <img src="https://cdn1.iconfinder.com/data/icons/logotypes/32/badge-css-3-64.png" alt="">
+            <img src="https://www.vhv.rs/dpng/d/456-4562295_library-of-javascript-icon-graphic-freeuse-png-files.png" alt="">
+            <img src="https://cdn4.iconfinder.com/data/icons/logos-3/600/React.js_logo-128.png" alt="">
+            <img src="https://cdn2.iconfinder.com/data/icons/amazon-aws-stencils/100/SDKs_copy_nodeJS-64.png" alt="">
+            <img src="https://ajeetchaulagain.com/static/7cb4af597964b0911fe71cb2f8148d64/87351/express-js.png" alt="">
+            <img src="https://marketplacedesignoye.s3.ap-south-1.amazonaws.com/mongodb-branding-icon-symbol-logo-vector-_1540.png" alt="">
+        </div>
+
+        <div class="m25">
+            <img src="/images/Linkedin icon.png" alt="linked">
+            <img src="/images/insta icon1.png" alt="">
+            <img src="/images/faceBook icon.png" alt="">
+            <img src="/images/X icon.png" alt="">
+        </div>
+    </div>
+    <div class="main3">
+        
+    </div>
+
+    <script>
+        document.getElementById('b').onclick = function(){
+            document.getElementById('h1').innerHTML="Junior Developer";
+            document.getElementById('h2').innerHTML="Intern in NivoTech";
+            document.getElementById('h3').innerHTML="B.tech CSE Student";
+            document.getElementById('visiable').style.display='none';
+            document.getElementById('hidden').style.display='block';
+            document.getElementById('hidden').style.color='white';
+        }
+    </script>
+</body>
+</html>
